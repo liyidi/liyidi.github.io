@@ -19,11 +19,11 @@ redirect_from:
 
 # **About Me**
 
-Yidi Li is currently an _Associate Professor_ in the College of Computer Science and Technology at Taiyuan University of Technology (太原理工大学, 计算机科学与技术学院), and the director of the _Multimodal Intelligent Human-Robot Interaction Laboratory (**[多模态智能人机交互实验室](https://rjsci.com/zh/lab/11097-MIHRI)**, MIHRI Lab)_. She is currently a CSC-funded Postdoctoral Researcher at the _[Robot Perception and Learning Lab](https://rpl-as-ucl.github.io/)_, University College London, UK. Previously, she was a CSC-funded Postdoctoral Researcher at the _[Robotic Manipulation Lab. / Harada Lab.](https://www.roboticmanipulation.org/english/)_, the University of Osaka, Japan. She received her Ph.D. degree in Computer Science and Technology from Peking University under the supervision of ***[Prof. Hong Liu](https://robotics.pkusz.edu.cn)*** in 2023.
+I am an Associate Professor in the College of Computer Science and Technology at Taiyuan University of Technology ([太原理工大学, 计算机科学与技术学院](https://ccst.tyut.edu.cn/info/2128/14151.htm)) and the director of the Multimodal Intelligent Human-Robot Interaction Laboratory ([多模态智能人机交互实验室](https://rjsci.com/zh/lab/11097-MIHRI), MIHRI Lab).
 
-Her research focuses on _multimodal embodied intelligence_, _audio-visual perception_, and _human-robot interaction_. Her work aims to enable robots and intelligent agents to perceive, understand, and interact with complex real-world environments by integrating complementary sensory modalities such as vision and audition.
+I am currently a CSC-funded Postdoctoral Researcher at the [Robot Perception and Learning Lab](https://rpl-as-ucl.github.io/), University College London, UK. Previously, I was a CSC-funded Postdoctoral Researcher at the [Robotic Manipulation Lab. / Harada Lab.](https://www.roboticmanipulation.org/english/), the University of Osaka, Japan. I received my Ph.D. in Computer Science and Technology from Peking University in 2023, under the supervision of [Prof. Hong Liu](https://robotics.pkusz.edu.cn).
 
-Her recent research covers audio-visual speaker tracking, multimodal robust representation learning, incomplete-modality perception, event-RGB fusion, and embodied perception. She has published more than 40 papers in international conferences and SCI journals in artificial intelligence, computer vision, and multimodal learning.
+My research focuses on multimodal embodied intelligence, audio-visual perception, and human-robot interaction. I study how to integrate complementary sensory information, particularly vision and audio, to enable robust perception and interaction in complex environments, including scenarios with missing modalities.
 
 
 # 📣📣 Call for members📣📣
