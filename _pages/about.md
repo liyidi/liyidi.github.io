@@ -44,6 +44,8 @@ Her recent research covers audio-visual speaker tracking, multimodal robust repr
 - <font color=red>学习访问：优秀学生可推荐至国内外知名院校交流、学习和访学。</font>
   
 # 🥳 News
+- 2026.12 📄 **Sound2Place** accepted by **AAAI 2027**!
+- 2026 🏆 One paper from MIHRI Lab received the **Hot Paper Award** at **ACAIT 2026**!
 - 2026.05 📄 One paper accepted by **Pattern Recognition**! <font color=red>(SCI Q1-top)</font>
 - 2026.05 📄 One paper early accepted by **MICCAI 2026**!
 - 2026.01 📄 Three papers accepted by **ICASSP 2026**!
@@ -104,6 +106,8 @@ Her recent research covers audio-visual speaker tracking, multimodal robust repr
 -->
 
 # 📝 Publications 
+- Chenyu Wang, **Yidi Li**\*, Liang Qin, Yi Shi, Yanwen Guo, Dimitrios Kanoulas, Weiwei Wan, Kensuke Harada. **Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards.** *AAAI Conference on Artificial Intelligence* (AAAI), 2027. `Accepted`
+
 - **Yidi Li**, Yihan Li, etc. **Global-Local Distillation Network-Based Audio-Visual Speaker Tracking with Incomplete Modalities.** *Pattern Recognition*, 2026. <font color=red>(SCI Q1-top)</font> 
 
 - Yihan Li, **Yidi Li**\*, etc. **AVCLNet: Multimodal Multi-Speaker Tracking Network Using Audio-Visual Contrastive Learning.** *CAAI Transactions on Intelligence Technology*, 2026, 11(1): 238–255. <font color=red>(SCI Q1-top)</font>
